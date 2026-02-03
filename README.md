@@ -5,7 +5,7 @@ Go SDK for Claude Agent. This is a Go port of the official [Claude Agent SDK for
 ## Installation
 
 ```bash
-go get github.com/your-org/claude-agent-sdk-go-plus
+go get github.com/54huige/claude-agent-sdk-go-plus
 ```
 
 **Prerequisites:**
